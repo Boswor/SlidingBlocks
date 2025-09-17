@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+    <title>GCBCXH6</title>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+
+<body>
+    <script type="module" src="../src/js/main.js"></script>
+    <div class="menu-bar">
+        <a class="title" href="https://www.geocaching.com/geocache/GCBCXH6">
+            GCBCXH6<span class="hide-lg"> - SLIDING BLOCKS #3 - L'Âne Rouge</span>
+        </a>
+
+        <div class="controls">
+            <div id="btnReset" class="button"> <span class="hide-vm"> Recommencer</span>🔄</div>
+            <div id="btnUndo" class="button"> <span class="hide-vm"> Annuler le dernier déplacement</span>↩️</div>
+        </div>
+    </div>
+
+    <div id="board">
+    </div>
+
+    <div id="statusRow">
+        <div>Déplacements : <span id="moves">0</span></div>
+    </div>
+
+    <script>
+        const COLS = 4, ROWS = 5;     // Plateau 4x5
+
+        const xwin = 1;
+        const ywin = 3;
+
+        const cellSize = 12;
+
+        const redWidth = 2;
+        const redHeight = 2;
+
+        // Disposition initiale des pièces
+        const initialPieces = [
+            { id: 'red', x: 1, y: 0, w: 2, h: 2, cls: 'red ane' },
+            { id: 'y1', x: 0, y: 0, w: 1, h: 2, cls: 'yellow' },
+            { id: 'y2', x: 3, y: 0, w: 1, h: 2, cls: 'yellow' },
+            { id: 'y3', x: 0, y: 2, w: 1, h: 2, cls: 'yellow' },
+            { id: 'y4', x: 3, y: 2, w: 1, h: 2, cls: 'yellow' },
+            { id: 'x1', x: 1, y: 2, w: 2, h: 1, cls: 'yellow' },
+            { id: 's1', x: 1, y: 3, w: 1, h: 1, cls: 'yellow' },
+            { id: 's2', x: 2, y: 3, w: 1, h: 1, cls: 'yellow' },
+            { id: 's3', x: 0, y: 4, w: 1, h: 1, cls: 'yellow' },
+            { id: 's4', x: 3, y: 4, w: 1, h: 1, cls: 'yellow' }
+        ];
+
+        // Murs fixes
+        const walls = [
+        ];
+
+        const encoded = "1125390c1720648f0234a4365c043b2eed46d71a4f19043f407425243c001d263a313923c125cf3e27346275da12344b";
+        const key = "DN4WtXKIcsgPtmaPsN5sKMu7wsrEmPpz";
+    </script>
+</body>
+
+</html>

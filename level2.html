@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+    <title>GCBCXHD</title>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+
+<body>
+    <script type="module" src="../src/js/main.js"></script>
+    <div class="menu-bar">
+        <a class="title" href="https://www.geocaching.com/geocache/GCBCXHD">
+            GCBCXHD<span class="hide-lg"> - SLIDING BLOCKS #2 - L'objet voyageur</span>
+        </a>
+
+        <div class="controls">
+            <div id="btnReset" class="button"> <span class="hide-vm"> Recommencer</span>🔄</div>
+            <div id="btnUndo" class="button"> <span class="hide-vm"> Annuler le dernier déplacement</span>↩️</div>
+        </div>
+    </div>
+
+    <div id="board">
+    </div>
+
+    <div id="statusRow">
+        <div>Déplacements : <span id="moves">0</span></div>
+    </div>
+
+    <script>
+        const COLS = 4, ROWS = 6;     // Plateau 4x6
+
+        const xwin = 3;
+        const ywin = 5;
+
+        const cellSize = 11;
+
+        const redWidth = 1;
+        const redHeight = 1;
+
+
+        // Disposition initiale des pièces
+        const initialPieces = [
+            { id: 'red', x: 0, y: 0, w: redWidth, h: redHeight, cls: 'red tb' },
+            { id: 'bs', x: 1, y: 2, w: 2, h: 2, cls: 'yellow' },
+            { id: 's1', x: 2, y: 1, w: 1, h: 1, cls: 'yellow' },
+            { id: 's2', x: 3, y: 1, w: 1, h: 1, cls: 'yellow' },
+            { id: 's3', x: 0, y: 4, w: 1, h: 1, cls: 'yellow' },
+            { id: 's4', x: 1, y: 4, w: 1, h: 1, cls: 'yellow' },
+            { id: 'x1', x: 0, y: 1, w: 2, h: 1, cls: 'yellow' },
+            { id: 'x2', x: 2, y: 4, w: 2, h: 1, cls: 'yellow' },
+            { id: 'y1', x: 0, y: 2, w: 1, h: 2, cls: 'yellow' },
+            { id: 'y2', x: 3, y: 2, w: 1, h: 2, cls: 'yellow' },
+
+        ];
+
+        // Murs fixes
+        const walls = [
+            { x: 1, y: 0 },
+            { x: 2, y: 0 },
+            { x: 1, y: 5 },
+            { x: 2, y: 5 }
+        ];
+
+        const encoded = "68d04a553d150b3928180f04d1021b0c2122bb21067021352408313f60782209eb331d33250920019032313f0d";
+        const key = "FVF3HoBWHlAH4gUsSBveKoaDZtEb2NKL";
+    </script>
+</body>
+
+</html>

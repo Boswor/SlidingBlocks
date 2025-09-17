@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+    <title>GCBCXHJ</title>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+
+<body>
+    <script type="module" src="../src/js/main.js"></script>
+    <div class="menu-bar">
+        <a class="title" href="https://www.geocaching.com/geocache/GCBCXHJ">
+            GCBCXHJ<span class="hide-lg"> - SLIDING BLOCKS #1 - Le sac à dos du géocacheur</span>
+        </a>
+
+        <div class="controls">
+            <div id="btnReset" class="button"> <span class="hide-vm"> Recommencer</span>🔄</div>
+            <div id="btnUndo" class="button"> <span class="hide-vm"> Annuler le dernier déplacement</span>↩️</div>
+        </div>
+    </div>
+
+    <div id="board">
+    </div>
+
+    <div id="statusRow">
+        <div>Déplacements : <span id="moves">0</span></div>
+    </div>
+
+    <script>
+        const COLS = 6, ROWS = 8;     // Plateau 6x8
+
+        const xwin = 2;
+        const ywin = 6
+
+        const redWidth = 2;
+        const redHeight = 2;
+
+        const cellSize = 8;
+
+
+        // Disposition initiale des pièces
+        const initialPieces = [
+            { id: 'red', x: 0, y: 0, w: 2, h: 2, cls: 'red crayon' },
+            { id: 's1', x: 0, y: 2, w: 2, h: 2, cls: 'yellow pile' },
+            { id: 's2', x: 2, y: 2, w: 2, h: 2, cls: 'yellow gps' },
+            { id: 'x1', x: 0, y: 4, w: 2, h: 1, cls: 'yellow pince-a-epiler' },
+            { id: 'x2', x: 2, y: 4, w: 2, h: 1, cls: 'yellow lampe' },
+            { id: 'x3', x: 0, y: 5, w: 2, h: 1, cls: 'yellow aimant' },
+            { id: 'x4', x: 2, y: 5, w: 2, h: 1, cls: 'yellow pince' },
+        ];
+
+        // Murs fixes
+        const walls = [
+            { x: 2, y: 0 },
+            { x: 2, y: 1 },
+            { x: 3, y: 0 },
+            { x: 3, y: 1 },
+            { x: 4, y: 0 },
+            { x: 4, y: 1 },
+            { x: 5, y: 0 },
+            { x: 5, y: 1 },
+            { x: 4, y: 3 },
+            { x: 5, y: 3 },
+            { x: 4, y: 4 },
+            { x: 5, y: 4 },
+            { x: 4, y: 5 },
+            { x: 5, y: 5 },
+            { x: 4, y: 6 },
+            { x: 5, y: 6 },
+            { x: 4, y: 7 },
+            { x: 5, y: 7 },
+            { x: 0, y: 6 },
+            { x: 1, y: 6 },
+            { x: 0, y: 7 },
+            { x: 1, y: 7 }
+        ];
+
+        const encoded = "1b1d650a4c42673204517453121f09383f17bd0fb825fb3a1230053a1607051e271a207a500d233c1c04007c10";
+        const key = "xrikh7VOMUYFbdnrTiuQBtu9qK8uuV8D";
+    </script>
+</body>
+
+</html>
